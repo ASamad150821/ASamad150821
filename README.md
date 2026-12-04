@@ -1,8 +1,8 @@
 # Hi, I'm Mohammed Samad!
 
-A results-driven software developer in test (SDET) with 10+ years of experience across banking, wealth management and the public sector. Proven expertise in defining and driving test automation strategies using Selenium, Cypress, TypeScript and Python to deliver reliable, high-quality software for business-critical financial systems. Experienced in mentoring junior testers, embedding automation best practice across teams, and working closely with engineers throughout the full software development life cycle. I enjoy helping teams build and lead high-performing QA functions.
+A results-driven software developer in test (SDET) with 10+ years of experience across banking, wealth management and the public sector. Proven expertise in defining and driving test automation strategies using Selenium, Cypress, TypeScript and Python to deliver reliable, high-quality software for business-critical financial systems. Experienced in mentoring junior testers, embedding automation best practice across teams, and working closely with engineers throughout the full software development life cycle. 
 
-I'm also growing as a junior full-stack developer (React, TypeScript, Node/Express), which helps me write better tests because I understand how the product is built.
+Additionally, experienced in building full stack apps in React, TypeScript and Node/Express, allowing me to deepen my understanding of product development: from how they are built, how they break and how they are released.
 
 ## What I can do for you
 
@@ -35,10 +35,6 @@ I'm also growing as a junior full-stack developer (React, TypeScript, Node/Expre
 - ISTQB Certified Tester, Foundation Level
 - ISTQB Advanced Level, Test Analyst
 - ISTQB Advanced Level, Test Automation Engineer
-
-## Background
-
-Over 10 years in testing at HSBC, Investec and the public sector. The projects here are my own personal work, built on public or self-made applications.
 
 ## Get in touch
 
