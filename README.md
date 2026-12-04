@@ -2,7 +2,7 @@
 
 A results-driven software developer in test (SDET) with 10+ years of experience across banking, wealth management and the public sector. Proven expertise in defining and driving test automation strategies using Selenium, Cypress, TypeScript and Python to deliver reliable, high-quality software for business-critical financial systems. Experienced in mentoring junior testers, embedding automation best practice across teams, and working closely with engineers throughout the full software development life cycle. 
 
-Additionally, experienced in building full stack apps in React, TypeScript and Node/Express, allowing me to deepen my understanding of product development: from how they are built, how they break and how they are released.
+Additionally, experienced in building full-stack apps in React, TypeScript and Node/Express, allowing me to deepen my understanding of how products are built, how they break and how they are released.
 
 ## What I can do for you
 
