@@ -1,8 +1,6 @@
 # Hi, I'm Mohammed Samad!
 
-Currently, I am a Senior SDET based in London with 10+ years in quality engineering across banking and the public sector. I help teams and clients ship with confidence through reliable test automation, careful manual testing and clear bug reports.
-
-I'm also growing as a junior full-stack developer (React, TypeScript, Node/Express), which helps me write better tests because I understand how the product is built.
+A results-driven software developer in test (SDET) with 10+ years of experience across banking, wealth management and the public sector. Proven expertise in defining and driving test automation strategies using Selenium, Cypress, TypeScript and Python to deliver reliable, high-quality software for business-critical financial systems. Experienced in mentoring junior testers, embedding automation best practice across teams, and working closely with engineers throughout the full software development life cycle. Now seeking a Senior SDET role to help build and lead a high-performing QA function.
 
 ## What I can do for you
 
