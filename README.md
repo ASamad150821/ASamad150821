@@ -17,7 +17,11 @@ Additionally, experienced in building full-stack apps in React, TypeScript and N
 | Project | What it shows |
 | --- | --- |
 | [Noise-Reporter-Application](https://github.com/ASamad150821/Noise-Reporter-Application) ([live demo](https://noise-reporter-application.vercel.app)) | React, TypeScript, Vite and Tailwind frontend with an Express and SQLite backend, tested with Cypress and run in CI |
+| [cypress-typescript-framework-demo](https://github.com/ASamad150821/cypress-typescript-framework-demo) | A Cypress + TypeScript test framework for a practice shop checkout: page objects, smoke and regression tags and an HTML report on every CI run |
 | [GiftSweetsBagApplication](https://github.com/ASamad150821/GiftSweetsBagApplication) ([live demo](https://giftsweetbagapplication.vercel.app)) | React, TypeScript and Express storefront with PostgreSQL, Prisma, JWT auth and Vitest + Supertest API tests |
+| [playwright-typescript-demo](https://github.com/ASamad150821/playwright-typescript-demo) | The same shop checkout tests rebuilt in Playwright, with a ready-logged-in fixture and an HTML report |
+| [api-testing-bruno-postman-demo](https://github.com/ASamad150821/api-testing-bruno-postman-demo) | API tests for a public REST API, built in both Bruno and Postman, with a plain-English quality summary |
+| [accessibility-audit-sample](https://github.com/ASamad150821/accessibility-audit-sample) | A sample WCAG 2.2 AA accessibility review: automated scans plus manual checks, with a report of what to fix |
 
 ## Tech and tools
 
