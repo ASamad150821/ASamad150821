@@ -17,7 +17,6 @@ Additionally, experienced in building full-stack apps in React, TypeScript and N
 | Project | What it shows |
 | --- | --- |
 | [Noise-Reporter-Application](https://github.com/ASamad150821/Noise-Reporter-Application) ([live demo](https://noise-reporter-application.vercel.app)) | React, TypeScript, Vite and Tailwind frontend with an Express and SQLite backend, tested with Cypress and run in CI |
-| [Noise-Reporter-Application-End-To-End](https://github.com/ASamad150821/Noise-Reporter-Application-End-To-End) | The same product with a larger Cypress suite that includes API assertions, tutorials and a bug write-up |
 | [GiftSweetsBagApplication](https://github.com/ASamad150821/GiftSweetsBagApplication) ([live demo](https://giftsweetbagapplication.vercel.app)) | React, TypeScript and Express storefront with PostgreSQL, Prisma, JWT auth and Vitest + Supertest API tests |
 
 ## Tech and tools
